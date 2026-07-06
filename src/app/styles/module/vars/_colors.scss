@@ -1,0 +1,11 @@
+@use 'sass:color' as sassColor;
+
+$black: hsl(0 0% 0%);
+$white: hsl(0 0% 100%);
+
+$gray500: hsl(221 41.69% 11.07%);
+$gray900: hsl(221 41.69% 11.07%);
+
+$black50: sassColor.change($black, $alpha: 0.5);
+$white10: sassColor.change($white, $alpha: 0.1);
+$white50: sassColor.change($white, $alpha: 0.5);

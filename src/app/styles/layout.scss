@@ -1,0 +1,46 @@
+@use '@/app/styles/module' as *;
+
+// Scrollbar styles
+
+$scroll-bg: hsl(215 28% 17%);
+$scroll-color: hsl(215 14% 64% / 0.35);
+
+::-webkit-scrollbar {
+  width: rem(8);
+  height: rem(4);
+  background: $scroll-bg;
+
+  // ::-webkit-scrollbar-thumbs
+
+  &-thumb {
+    background: $scroll-color;
+    border-radius: rem(4);
+  }
+}
+
+// Body tag styles
+body {
+  // Lock scroll
+  .lock {
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: none;
+  }
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 100%;
+  overflow: clip;
+  color: $main-color;
+  background: $main-bg-color;
+
+  > main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+  }
+}
